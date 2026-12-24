@@ -1,0 +1,9 @@
+set_io LED1 42
+set_io LED2 43
+set_io xtal_in 20
+
+set_io xclk 25
+set_io pwdn 26
+set_io reset 27
+set_io sda 28
+set_io scl 31

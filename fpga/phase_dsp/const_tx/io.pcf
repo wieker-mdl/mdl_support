@@ -1,0 +1,7 @@
+
+
+set_io xtal_in 35
+
+
+set_io tx_out 26
+set_io tx_out_n 27
